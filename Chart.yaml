@@ -7,8 +7,9 @@ keywords:
 type: application
 version: 1.0.0
 appVersion: "26.08.2025"
-home: ""
-sources: ""
+home: "https://github.com/Muhdy9ted/hello-web-helm"
+sources:
+  - "https://github.com/Muhdy9ted/hello-web-helm"
 maintainers:
-  name: Muhammed
-  email: muhammedu9ted@yahoo.com
+  - name: Muhammed
+    email: muhammedu9ted@yahoo.com
