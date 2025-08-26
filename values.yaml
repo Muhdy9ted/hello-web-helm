@@ -1,4 +1,3 @@
-
 replicaCount: 1
 
 image:
@@ -9,6 +8,13 @@ image:
 service:
   type: ClusterIP
   port: 80
+
+ingress:
+  enabled: false
+  className: ""
+  host: "hello.local"
+  path: /
+  tls: false 
 
 # The HTML content to serve
 html: |
